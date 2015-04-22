@@ -2,7 +2,7 @@
 
 2. Descrição do Problema
 
-3.Descrição da Solução
+3. Descrição da Solução
 
 4. Stakeholders
 
